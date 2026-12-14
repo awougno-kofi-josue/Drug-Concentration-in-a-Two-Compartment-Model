@@ -1,0 +1,25 @@
+# Python cache & environments
+__pycache__/
+*.py[cod]
+venv/
+.venv/
+
+# LaTeX source, generated tables, and Beamer build files
+*.tex
+*.aux
+*.log
+*.nav
+*.out
+*.pdf
+*.snm
+*.synctex.gz
+*.toc
+*.vrb
+
+# Generated data and figures (remove lines below if you WANT to keep results.json or figs/)
+figs/
+results.json
+
+# OS / Editor
+.DS_Store
+.vscode/
