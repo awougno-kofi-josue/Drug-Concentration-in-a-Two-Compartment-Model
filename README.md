@@ -11,7 +11,7 @@ This repository contains the computational scripts used to solve the two-compart
 ├── make_tables.py       # Parses simulation outputs (results.json) into LaTeX tables
 └── README.md            # Project documentation[cite: 1]
 
-
+```
 
 ## License
 This project is licensed under the MIT License — see the [LICENSE](LICENSE) file for details.
